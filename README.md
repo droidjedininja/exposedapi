@@ -204,4 +204,4 @@ environment variables, but send no requests.
 - Response bodies are not stored; reports contain length and SHA-256 only
 - Results are review candidates, not vulnerability claims
 
-Copyright © 2026 Freddie. All rights reserved.
+Copyright © 2026 digitaldefensehq. All rights reserved.
